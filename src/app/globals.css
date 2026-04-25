@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #111111;
+  --color-background: #f1f1f1;
+  
+  --font-sans: var(--font-montserrat), sans-serif;
+  --font-serif: var(--font-playfair), serif;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-primary);
+  margin: 0;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  letter-spacing: -0.01em;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Elegant Text Styles */
+.text-outline {
+  color: transparent;
+  -webkit-text-stroke: 1px #000;
+}
+
+.text-outline-black {
+  color: transparent;
+  -webkit-text-stroke: 1px #000;
+}
+
+.text-outline-light {
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.4);
+}
